@@ -1,5 +1,17 @@
 # 📦 Supply Chain Performance Dashboard – Power BI Project
 
+COMPANY: CODTECH IT SOLUTIONS
+
+NAME: Sutar Rutuja
+
+INTERN ID: CMUW8MTF02
+
+DOMAIN: DATA ANALYTICS
+
+DURATION: 4 WEEKS
+
+MENTOR: NEELA SANTOSH KUMAR
+
 ## 📌 Project Overview
 
 The **Supply Chain Performance Dashboard** is an interactive Power BI solution designed to monitor, analyze, and optimize supply chain operations. The dashboard provides real-time insights into order fulfillment, delivery performance, warehouse efficiency, supplier performance, inventory management, and logistics costs.
@@ -193,7 +205,7 @@ Supply Chain Dashboard
 
 ## 👨‍💻 Author
 
-**Mayank Vijayvargiya**
+**Sutar Rutuja**
 Data Analyst Intern
 
 ### Skills Demonstrated
